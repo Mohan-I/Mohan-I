@@ -55,7 +55,7 @@
     </td>
     <td align="center">
       <a href="https://codepen.io/mohan-yadav">
-        <img src="./codepen.svg" height="32" alt="CodePen">
+        <img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen">
       </a>
     </td>
     <td align="center">
