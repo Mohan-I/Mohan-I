@@ -1,4 +1,4 @@
-[![MasterHead](https://64.media.tumblr.com/61BVTrB47erypG3tevi1U9Fv6BbNUBEiuiX/tumblr_owi25v6uAo1r4gsiio1_1280.gif)](https://mohan-i.vercel.app)
+[![MasterHead](./hero_mohan.webp)](https://mohan-i.vercel.app)
 
 <div align="center">
 
@@ -55,7 +55,7 @@
     </td>
     <td align="center">
       <a href="https://codepen.io/mohan-yadav">
-        <img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen">
+        <img src="./codepen.svg" alt="CodePen">
       </a>
     </td>
     <td align="center">
@@ -199,7 +199,6 @@
 
 ## 📄 MISSION DOSSIER
 
-[![MasterHead](./hero.webp)](https://mohan-i.vercel.app)
 <div align="center">
 
 [![Resume](https://img.shields.io/badge/📄_VIEW_RESUME-4285F4?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/1BVTrB47erypG3tevi1U9Fv6BbNUBEiuiX/view?usp=sharing)
