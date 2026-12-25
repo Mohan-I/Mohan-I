@@ -1,4 +1,4 @@
-[![MasterHead](./hero_mohan.webp)](https://mohan-i.vercel.app)
+[![MasterHead](./hero_mohan_img.webp)](https://mohan-i.vercel.app)
 
 <div align="center">
 
