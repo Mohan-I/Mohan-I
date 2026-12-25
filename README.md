@@ -1,4 +1,4 @@
-[![MasterHead](./hero_mohan.webp)](https://mohan-i.vercel.app)
+[![MasterHead](./hero_mohan_img.webp)](https://mohan-i.vercel.app)
 
 <div align="center">
 
@@ -262,7 +262,7 @@
 
 ## Let’s Connect
 
-I’m interested in opportunities involving **backend engineering, distributed systems, infrastructure, and performance-focused product development**.
+I’m interested in opportunities involving **backend engineering, distributed systems, machine learning, artificial intelligence, infrastructure, and performance-focused product development**.
 
 **[Portfolio](https://mohan-i.vercel.app/)** · **[GitHub](https://github.com/mohan-i)** · **[LinkedIn](https://linkedin.com/in/mohan-yadav-developer)** · **[Email](mailto:mohanshyadav@gmail.com)**
 
